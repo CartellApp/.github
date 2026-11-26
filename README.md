@@ -10,9 +10,9 @@
 
 <a href="https://cartellapp.ir">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=F2D56A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=9A6F1A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=F2D56A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics" alt="Cartell — Automotive Service Operating System &amp; Digital Vehicle Passport" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/assets/typing-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/assets/typing-light.svg">
+    <img src="./profile/assets/typing-dark.svg" alt="Cartell — Automotive Service Operating System &amp; Digital Vehicle Passport" width="820" />
   </picture>
 </a>
 
@@ -57,11 +57,32 @@
 
 Instead of keeping maintenance records trapped inside paper notebooks or disconnected local tools, Cartell bridges both sides of the service bay:
 
-| Experience | Who It Serves | Value Delivered |
-| :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Workshop&nbsp;Console** | Service Centers &amp; Mechanics | Fast digital invoicing, structured service checklists, live inventory control, customer retention CRM, and executive BI dashboards. |
-| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Driver&nbsp;Garage** | Vehicle Owners | A portable digital vehicle passport across workshops, automated mileage and time-based maintenance alerts, and AI vehicle guidance. |
-| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Receipt.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Digital&nbsp;Receipts** | Guests &amp; Customers | Instant shareable service invoices displaying itemized parts, labor, inspection checklists, and next recommended service milestones. |
+<table>
+  <thead>
+    <tr>
+      <th width="210" align="left">Experience</th>
+      <th width="210" align="left">Who It Serves</th>
+      <th align="left">Value Delivered</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="210"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<strong>Workshop&nbsp;Console</strong></td>
+      <td>Service Centers &amp; Mechanics</td>
+      <td>Fast digital invoicing, structured service checklists, live inventory control, customer retention CRM, and executive BI dashboards.</td>
+    </tr>
+    <tr>
+      <td width="210"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<strong>Driver&nbsp;Garage</strong></td>
+      <td>Vehicle Owners</td>
+      <td>A portable digital vehicle passport across workshops, automated mileage and time-based maintenance alerts, and AI vehicle guidance.</td>
+    </tr>
+    <tr>
+      <td width="210"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Receipt.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<strong>Digital&nbsp;Receipts</strong></td>
+      <td>Guests &amp; Customers</td>
+      <td>Instant shareable service invoices displaying itemized parts, labor, inspection checklists, and next recommended service milestones.</td>
+    </tr>
+  </tbody>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/assets/divider-dark.svg">

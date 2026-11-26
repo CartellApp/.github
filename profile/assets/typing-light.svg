@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 44" width="820" height="44" role="img" aria-label="Cartell — Automotive Service Operating System &amp; Digital Vehicle Passport">
+  <defs>
+    <clipPath id="clipL1-light">
+      <rect x="0" y="0" width="820" height="44">
+        <animate attributeName="width" values="820;820;0;0;820" keyTimes="0;0.26;0.31;0.90;1" dur="14s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipL2-light">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.32;0.42;0.58;0.62;1" dur="14s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipL3-light">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.63;0.73;0.87;0.90;1" dur="14s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <style>
+      .tline { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 18.5px; font-weight: 700; letter-spacing: 0.2px; }
+      @keyframes caretBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+      .caret { animation: caretBlink 0.9s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipL1-light)">
+    <text x="410" y="28" text-anchor="middle" fill="#9A6F1A" class="tline">Automotive Service Operating System &amp; Digital Vehicle Passport</text>
+  </g>
+  <g clip-path="url(#clipL2-light)">
+    <text x="410" y="28" text-anchor="middle" fill="#9A6F1A" class="tline">Fast Digital Invoicing · Smart Inventory · Predictive Alerts</text>
+  </g>
+  <g clip-path="url(#clipL3-light)">
+    <text x="410" y="28" text-anchor="middle" fill="#9A6F1A" class="tline">16 Executive BI Reports · Omnichannel CRM · AI Diagnostics</text>
+  </g>
+
+  <!-- Subtle pulsing left/right terminal accent ticks -->
+  <rect x="18" y="13" width="3" height="18" rx="1.5" fill="#B58316" class="caret" />
+  <rect x="799" y="13" width="3" height="18" rx="1.5" fill="#B58316" class="caret" />
+</svg>
