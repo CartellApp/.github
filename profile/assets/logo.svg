@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Cartell brand emblem">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171410" />
+      <stop offset="100%" stop-color="#090807" />
+    </linearGradient>
+    <linearGradient id="rim-grad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0B52E" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#9A6F1A" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#E0B52E" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="26" y1="18" x2="94" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D56A" />
+      <stop offset="45%" stop-color="#E0B52E" />
+      <stop offset="100%" stop-color="#9A6F1A" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0B52E" stop-opacity="0.32" />
+      <stop offset="70%" stop-color="#C9A02A" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#C9A02A" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      @keyframes ringSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      .spin-ring {
+        transform-origin: 60px 60px;
+        animation: ringSpin 22s linear infinite;
+      }
+      .glow-bloom {
+        animation: pulseGlow 4s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#bg-grad)" stroke="url(#rim-grad)" stroke-width="2" />
+  <circle cx="60" cy="60" r="48" fill="url(#halo)" class="glow-bloom" />
+
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#C9A02A" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 6" class="spin-ring" />
+
+  <!-- Faithful Cartell nested hexagon BrandMark -->
+  <path d="M60 22L92 40V76L60 94L28 76V40L60 22Z" fill="url(#gold-grad)" />
+  <path d="M60 37.2L78.1 47.6V68.4L60 78.8L41.9 68.4V47.6L60 37.2Z" fill="#1A1408" fill-opacity="0.24" />
+  <path d="M60 45.2L71.2 51.6V64.4L60 70.8L48.8 64.4V51.6L60 45.2Z" fill="#120E08" />
+  <circle cx="60" cy="58" r="3" fill="#E0B52E">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+</svg>

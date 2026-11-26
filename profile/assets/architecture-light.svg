@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Cartell System Architecture and Security Topology">
+  <defs>
+    <linearGradient id="archBg-light" x1="0" y1="0" x2="1200" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFAF9" />
+      <stop offset="100%" stop-color="#F3EFE6" />
+    </linearGradient>
+    <pattern id="archGrid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ECE6D8" stroke-width="1" />
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-edge {
+        stroke-dasharray: 6 6;
+        animation: dashFlow 1.6s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="528" rx="20" fill="url(#archBg-light)" stroke="#E3DCCB" stroke-width="1.5" />
+  <rect x="6" y="6" width="1188" height="528" rx="20" fill="url(#archGrid-light)" opacity="0.55" />
+
+  <!-- Header -->
+  <text x="34" y="40" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#B58316" class="mono">SYSTEM TOPOLOGY &amp; SECURITY BOUNDARIES</text>
+  <text x="34" y="64" font-size="20" font-weight="800" fill="#1C1917" class="sans">6-Service Container Stack with Next.js BFF &amp; Tenant-Isolated Django Core</text>
+  <rect x="948" y="28" width="218" height="30" rx="8" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1" />
+  <text x="1057" y="47" text-anchor="middle" font-size="11" font-weight="600" fill="#57534E" class="mono">Host Expose: :3000 &amp; :8000</text>
+
+  <!-- Column Headers -->
+  <text x="34" y="100" font-size="11" font-weight="700" letter-spacing="1" fill="#57534E" class="mono">01 · CLIENT SURFACES</text>
+  <text x="296" y="100" font-size="11" font-weight="700" letter-spacing="1" fill="#0284C7" class="mono">02 · NEXT.JS 15.1 BFF (:3000)</text>
+  <text x="588" y="100" font-size="11" font-weight="700" letter-spacing="1" fill="#B58316" class="mono">03 · DJANGO 5.1 CORE (:8000)</text>
+  <text x="916" y="100" font-size="11" font-weight="700" letter-spacing="1" fill="#059669" class="mono">04 · ASYNC &amp; GATEWAYS</text>
+
+  <!-- Orthogonal Connectors -->
+  <path d="M 254 166 L 296 166" fill="none" stroke="#0284C7" stroke-width="2" class="flow-edge" />
+  <path d="M 254 306 L 275 306 L 275 292 L 296 292" fill="none" stroke="#0284C7" stroke-width="2" class="flow-edge" />
+  <path d="M 546 184 L 588 184" fill="none" stroke="#B58316" stroke-width="2.2" class="flow-edge" />
+  <path d="M 546 320 L 588 320" fill="none" stroke="#B58316" stroke-width="2.2" class="flow-edge" />
+  <path d="M 874 184 L 916 184" fill="none" stroke="#059669" stroke-width="2" class="flow-edge" />
+  <path d="M 874 446 L 895 446 L 895 212 L 916 212" fill="none" stroke="#059669" stroke-width="1.8" class="flow-edge" />
+  <path d="M 874 318 L 916 318" fill="none" stroke="#C9A02A" stroke-width="2" class="flow-edge" />
+  <path d="M 874 352 L 888 352 L 888 446 L 916 446" fill="none" stroke="#C9A02A" stroke-width="2" class="flow-edge" />
+
+  <!-- Animated request beads -->
+  <circle r="4" fill="#0284C7">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 254 166 L 296 166" />
+  </circle>
+  <circle r="4.5" fill="#B58316">
+    <animateMotion dur="2s" repeatCount="indefinite" path="M 546 320 L 588 320" />
+  </circle>
+  <circle r="4" fill="#059669">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 874 446 L 895 446 L 895 212 L 916 212" />
+  </circle>
+
+  <!-- COL 1: Clients -->
+  <rect x="34" y="114" width="220" height="122" rx="14" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="50" y="140" font-size="14" font-weight="700" fill="#1C1917" class="sans">Browser &amp; PWA</text>
+  <text x="50" y="160" font-size="11.5" fill="#57534E" class="sans">/mechanic · /customer · /admin</text>
+  <text x="50" y="178" font-size="11.5" fill="#57534E" class="sans">/invoices/[token] · /chat SSE</text>
+  <rect x="50" y="194" width="188" height="26" rx="6" fill="#F3EFE6" stroke="#E3DCCB" stroke-width="1" />
+  <text x="144" y="211" text-anchor="middle" font-size="10.5" fill="#57534E" class="mono">Dual manifests + sw.js</text>
+
+  <rect x="34" y="252" width="220" height="122" rx="14" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="50" y="278" font-size="14" font-weight="700" fill="#1C1917" class="sans">Android (Capacitor 8)</text>
+  <text x="50" y="298" font-size="11.5" fill="#57534E" class="sans">Package: ir.cartell.app</text>
+  <text x="50" y="316" font-size="11.5" fill="#57534E" class="sans">Remote WebView + LaunchGate</text>
+  <rect x="50" y="332" width="188" height="26" rx="6" fill="#F3EFE6" stroke="#E3DCCB" stroke-width="1" />
+  <text x="144" y="349" text-anchor="middle" font-size="10.5" fill="#57534E" class="mono">FCM Push + SMS Retriever</text>
+
+  <rect x="34" y="390" width="220" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="50" y="416" font-size="14" font-weight="700" fill="#1C1917" class="sans">Public Catalog Consumers</text>
+  <text x="50" y="436" font-size="11.5" fill="#57534E" class="sans">Vehicle specs &amp; fluid lookup</text>
+  <text x="50" y="454" font-size="11.5" fill="#57534E" class="sans">APK download &amp; legal routes</text>
+  <rect x="50" y="468" width="188" height="22" rx="6" fill="#FEF6E0" />
+  <text x="144" y="483" text-anchor="middle" font-size="10" font-weight="700" fill="#855B0A" class="mono">/api/v1/catalog/vehicles/</text>
+
+  <!-- COL 2: Next.js BFF -->
+  <rect x="296" y="114" width="250" height="142" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="312" y="140" font-size="14" font-weight="700" fill="#1C1917" class="sans">Edge Middleware Guard</text>
+  <text x="312" y="160" font-size="11.5" fill="#57534E" class="sans">Role-hint routing (/mechanic,</text>
+  <text x="312" y="177" font-size="11.5" fill="#57534E" class="sans">/customer, /admin, /chat)</text>
+  <text x="312" y="197" font-size="11.5" fill="#57534E" class="sans">Blocks scanner next-action probes</text>
+  <rect x="312" y="214" width="218" height="26" rx="6" fill="#F0F9FF" />
+  <text x="421" y="231" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284C7" class="mono">Zero JWTs in localStorage</text>
+
+  <rect x="296" y="272" width="250" height="228" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="312" y="298" font-size="14" font-weight="700" fill="#1C1917" class="sans">BFF Proxy &amp; Cookie Vault</text>
+  <text x="312" y="318" font-size="11.5" fill="#57534E" class="sans">/api/auth/* &amp; /api/v1/[...path]</text>
+  <text x="312" y="342" font-size="11.5" fill="#1C1917" class="sans">• HttpOnly chafri_access / refresh</text>
+  <text x="312" y="362" font-size="11.5" fill="#1C1917" class="sans">• Origin / Referer CSRF enforcement</text>
+  <text x="312" y="382" font-size="11.5" fill="#1C1917" class="sans">• 3s in-flight refresh deduplication</text>
+  <text x="312" y="402" font-size="11.5" fill="#1C1917" class="sans">• Forwards X-Forwarded-For IP</text>
+  <text x="312" y="422" font-size="11.5" fill="#1C1917" class="sans">• Injects Bearer + X-Workshop-Id</text>
+  <rect x="312" y="446" width="218" height="36" rx="8" fill="#F3EFE6" stroke="#E3DCCB" stroke-width="1" />
+  <text x="421" y="468" text-anchor="middle" font-size="10.5" fill="#57534E" class="mono">CSP + nosniff + X-Frame: DENY</text>
+
+  <!-- COL 3: Django Core + Storage -->
+  <rect x="588" y="114" width="286" height="128" rx="14" fill="#FFFFFF" stroke="#C9A02A" stroke-opacity="0.65" stroke-width="1.2" />
+  <text x="604" y="140" font-size="14" font-weight="700" fill="#1C1917" class="sans">Multi-Tenant Auth &amp; RBAC</text>
+  <text x="604" y="160" font-size="11.5" fill="#57534E" class="sans">SimpleJWT (Rotate + Blacklist)</text>
+  <text x="604" y="178" font-size="11.5" fill="#57534E" class="sans">WorkshopContextMiddleware</text>
+  <text x="604" y="196" font-size="11.5" fill="#57534E" class="sans">TenantQuerySetMixin + OTP Purpose</text>
+  <rect x="604" y="208" width="254" height="22" rx="6" fill="#FEF6E0" />
+  <text x="731" y="223" text-anchor="middle" font-size="10" font-weight="700" fill="#855B0A" class="mono">Scoped by X-Workshop-Id (Owner/Staff)</text>
+
+  <rect x="588" y="256" width="286" height="124" rx="14" fill="#FFFFFF" stroke="#C9A02A" stroke-opacity="0.65" stroke-width="1.2" />
+  <text x="604" y="282" font-size="14" font-weight="700" fill="#1C1917" class="sans">Domain Services (13 Django Apps)</text>
+  <text x="604" y="302" font-size="11.5" fill="#1C1917" class="sans">• Atomic Invoicing &amp; 2-Tier Inventory</text>
+  <text x="604" y="320" font-size="11.5" fill="#1C1917" class="sans">• Portable CustomerVehicle Passport</text>
+  <text x="604" y="338" font-size="11.5" fill="#1C1917" class="sans">• Immutable Wallet Ledger &amp; Vouchers</text>
+  <text x="604" y="356" font-size="11.5" fill="#1C1917" class="sans">• 16 BI Reports &amp; Read-Only AI Tools</text>
+
+  <!-- Postgres & Redis -->
+  <rect x="588" y="394" width="138" height="106" rx="14" fill="#FFFDF8" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="602" y="420" font-size="13" font-weight="700" fill="#1C1917" class="sans">PostgreSQL 16</text>
+  <text x="602" y="440" font-size="11" fill="#57534E" class="sans">Internal network</text>
+  <text x="602" y="456" font-size="11" fill="#57534E" class="sans">SQLite dev mode</text>
+  <text x="602" y="482" font-size="10" fill="#B58316" class="mono">Soft-delete Base</text>
+
+  <rect x="736" y="394" width="138" height="106" rx="14" fill="#FFFDF8" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="750" y="420" font-size="13" font-weight="700" fill="#1C1917" class="sans">Redis 7</text>
+  <text x="750" y="438" font-size="10.5" fill="#57534E" class="mono">DB0: Celery Broker</text>
+  <text x="750" y="454" font-size="10.5" fill="#57534E" class="mono">DB1: Results</text>
+  <text x="750" y="470" font-size="10.5" fill="#57534E" class="mono">DB2: Cache &amp; OTP</text>
+  <text x="750" y="486" font-size="10" font-weight="700" fill="#059669" class="mono">noeviction policy</text>
+
+  <!-- COL 4: Async & External Gateways -->
+  <rect x="916" y="114" width="250" height="134" rx="14" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="932" y="140" font-size="14" font-weight="700" fill="#1C1917" class="sans">Celery Worker &amp; Beat</text>
+  <text x="932" y="160" font-size="11" fill="#57534E" class="mono">Asia/Tehran Cron Schedules:</text>
+  <text x="932" y="180" font-size="11.5" fill="#1C1917" class="sans">• 08:00 Low-stock scan</text>
+  <text x="932" y="198" font-size="11.5" fill="#1C1917" class="sans">• 10:00 Service reminders</text>
+  <text x="932" y="216" font-size="11.5" fill="#1C1917" class="sans">• */5m SMS delivery polling</text>
+  <text x="932" y="234" font-size="10.5" fill="#059669" class="mono">Redis SET NX day-locks</text>
+
+  <rect x="916" y="264" width="250" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="932" y="290" font-size="14" font-weight="700" fill="#1C1917" class="sans">SMS &amp; Push Channels</text>
+  <text x="932" y="310" font-size="11.5" fill="#57534E" class="sans">Pishgam · Mediana · FarazSMS</text>
+  <text x="932" y="328" font-size="11.5" fill="#57534E" class="sans">SMS.ir · Mock Driver</text>
+  <text x="932" y="352" font-size="11" fill="#B58316" class="mono">Firebase FCM + WebPush VAPID</text>
+
+  <rect x="916" y="390" width="250" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCCB" stroke-width="1.2" />
+  <text x="932" y="416" font-size="14" font-weight="700" fill="#1C1917" class="sans">Payments &amp; AI Router</text>
+  <text x="932" y="436" font-size="11.5" fill="#57534E" class="sans">az-iranian-bank-gateways</text>
+  <text x="932" y="454" font-size="11" fill="#57534E" class="mono">(BMI · SEP · Zarinpal wallet)</text>
+  <text x="932" y="478" font-size="11" fill="#0284C7" class="mono">OpenAI SDK / 9Router SSE</text>
+</svg>
