@@ -8,26 +8,39 @@
 
 <br />
 
-<h3><strong>Automotive Service Operating System &amp; Digital Vehicle Passport</strong></h3>
-<p><em>Connecting auto-service workshops and vehicle owners through digital invoicing, inventory control, automated service reminders, business analytics, and AI diagnostics.</em></p>
+<a href="https://cartellapp.ir">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=F2D56A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=9A6F1A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=1600&amp;color=F2D56A&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=44&amp;lines=Automotive+Service+Operating+System+%26+Digital+Vehicle+Passport;Fast+Digital+Invoicing+%C2%B7+Smart+Inventory+%C2%B7+Predictive+Alerts;16+Executive+BI+Reports+%C2%B7+Omnichannel+CRM+%C2%B7+AI+Diagnostics" alt="Cartell — Automotive Service Operating System &amp; Digital Vehicle Passport" />
+  </picture>
+</a>
+
+<p>Connecting auto-service workshops and vehicle owners through digital invoicing, inventory control, automated service reminders, business analytics, and AI diagnostics.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Next.js-090807?style=flat-square&amp;logo=nextdotjs&amp;logoColor=E0B52E" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&amp;logo=celery&amp;logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/Android-Capacitor-119EFF?style=flat-square&amp;logo=capacitor&amp;logoColor=white" alt="Capacitor Android" />
+  <a href="#architecture--tech-stack">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,nextjs,react,ts,tailwind,postgres,redis,firebase,androidstudio,docker&amp;perline=11&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,nextjs,react,ts,tailwind,postgres,redis,firebase,androidstudio,docker&amp;perline=11&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=py,django,nextjs,react,ts,tailwind,postgres,redis,firebase,androidstudio,docker&amp;perline=11&amp;theme=dark" alt="Cartell Tech Stack Icons" />
+    </picture>
+  </a>
 </p>
 
 <p>
-  <a href="#about-cartell">About</a> &bull;
-  <a href="#key-capabilities">Capabilities</a> &bull;
-  <a href="#product-showcase">Showcase</a> &bull;
-  <a href="#architecture--tech-stack">Architecture &amp; Stack</a> &bull;
-  <a href="#platforms">Platforms</a>
+  <img src="https://img.shields.io/badge/Celery-14120F?style=for-the-badge&amp;logo=celery&amp;logoColor=37814A" alt="Celery" />
+  <img src="https://img.shields.io/badge/Capacitor-14120F?style=for-the-badge&amp;logo=capacitor&amp;logoColor=38BDF8" alt="Capacitor" />
+  <a href="https://app.cartellapp.ir"><img src="https://custom-icon-badges.demolab.com/badge/Web_&_PWA-app.cartellapp.ir-14120F?style=for-the-badge&amp;logo=globe&amp;logoColor=14120F&amp;labelColor=C9A02A" alt="Web &amp; PWA" /></a>
+  <a href="https://cartellapp.ir"><img src="https://custom-icon-badges.demolab.com/badge/Website-cartellapp.ir-14120F?style=for-the-badge&amp;logo=link-external&amp;logoColor=14120F&amp;labelColor=E0B52E" alt="Website" /></a>
+</p>
+
+<p>
+  <a href="#about-cartell"><img src="https://custom-icon-badges.demolab.com/badge/-About-14120F?style=for-the-badge&amp;logo=info&amp;logoColor=E0B52E" alt="About" /></a>
+  <a href="#key-capabilities"><img src="https://custom-icon-badges.demolab.com/badge/-Capabilities-14120F?style=for-the-badge&amp;logo=zap&amp;logoColor=E0B52E" alt="Capabilities" /></a>
+  <a href="#product-showcase"><img src="https://custom-icon-badges.demolab.com/badge/-Showcase-14120F?style=for-the-badge&amp;logo=device-desktop&amp;logoColor=E0B52E" alt="Showcase" /></a>
+  <a href="#architecture--tech-stack"><img src="https://custom-icon-badges.demolab.com/badge/-Architecture-14120F?style=for-the-badge&amp;logo=cpu&amp;logoColor=E0B52E" alt="Architecture" /></a>
+  <a href="#platforms"><img src="https://custom-icon-badges.demolab.com/badge/-Platforms-14120F?style=for-the-badge&amp;logo=device-mobile&amp;logoColor=E0B52E" alt="Platforms" /></a>
 </p>
 
 </div>
@@ -38,7 +51,7 @@
   <img src="./profile/assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
-## About Cartell
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="28" height="28" align="absmiddle" alt="" /> About Cartell
 
 **Cartell** (`cartellapp.ir`) is a unified automotive service platform designed for oil-change centers, auto-service workshops, and everyday vehicle owners.
 
@@ -46,9 +59,9 @@ Instead of keeping maintenance records trapped inside paper notebooks or disconn
 
 | Experience | Who It Serves | Value Delivered |
 | :--- | :--- | :--- |
-| **Workshop Console** | Service Centers &amp; Mechanics | Fast digital invoicing, structured service checklists, live inventory control, customer retention CRM, and executive BI dashboards. |
-| **Driver Garage** | Vehicle Owners | A portable digital vehicle passport across workshops, automated mileage and time-based maintenance alerts, and AI vehicle guidance. |
-| **Digital Receipts** | Guests &amp; Customers | Instant shareable service invoices displaying itemized parts, labor, inspection checklists, and next recommended service milestones. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Workshop&nbsp;Console** | Service Centers &amp; Mechanics | Fast digital invoicing, structured service checklists, live inventory control, customer retention CRM, and executive BI dashboards. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Driver&nbsp;Garage** | Vehicle Owners | A portable digital vehicle passport across workshops, automated mileage and time-based maintenance alerts, and AI vehicle guidance. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Receipt.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;**Digital&nbsp;Receipts** | Guests &amp; Customers | Instant shareable service invoices displaying itemized parts, labor, inspection checklists, and next recommended service milestones. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/assets/divider-dark.svg">
@@ -56,36 +69,36 @@ Instead of keeping maintenance records trapped inside paper notebooks or disconn
   <img src="./profile/assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
-## Key Capabilities
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="28" height="28" align="absmiddle" alt="" /> Key Capabilities
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>&#9889; Fast Digital Invoicing</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Receipt.png" width="26" height="26" align="absmiddle" alt="" /> Fast Digital Invoicing</h3>
       <p>Look up returning vehicles by license plate or phone number, capture odometer readings, complete multi-point inspection checklists, and issue clean shareable receipts in seconds.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>&#128230; Smart Inventory Control</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" width="26" height="26" align="absmiddle" alt="" /> Smart Inventory Control</h3>
       <p>Organize parts and lubricants with structured categories and units, automatically adjust stock on every issued invoice, and receive proactive low-stock notifications.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>&#129517; Predictive Service Reminders</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bell.png" width="26" height="26" align="absmiddle" alt="" /> Predictive Service Reminders</h3>
       <p>Estimates upcoming maintenance windows from real driving patterns and dispatches timely SMS, Push, and in-app reminders before customers miss an oil or filter change.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>&#128202; 16 Executive BI Reports</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="26" height="26" align="absmiddle" alt="" /> 16 Executive BI Reports</h3>
       <p>Turn daily shop activity into actionable insights across profitability, parts vs. labor revenue, dead and fast-moving inventory, customer retention, and campaign conversion.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>&#128172; Omnichannel Customer CRM</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Speech%20Balloon.png" width="26" height="26" align="absmiddle" alt="" /> Omnichannel Customer CRM</h3>
       <p>Launch targeted retention campaigns, digital loyalty discounts, and automated post-service follow-ups powered by integrated workshop wallets and multi-channel messaging.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>&#129302; Role-Scoped AI Assistant</h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="26" height="26" align="absmiddle" alt="" /> Role-Scoped AI Assistant</h3>
       <p>Streaming conversational assistant helping drivers explore their vehicle maintenance history and helping shop owners query sales, customers, and inventory naturally.</p>
     </td>
   </tr>
@@ -97,7 +110,7 @@ Instead of keeping maintenance records trapped inside paper notebooks or disconn
   <img src="./profile/assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
-## Product Showcase
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="28" height="28" align="absmiddle" alt="" /> Product Showcase
 
 ### Workshop Console Walkthrough
 
@@ -162,7 +175,7 @@ Instead of keeping maintenance records trapped inside paper notebooks or disconn
   <img src="./profile/assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
-## Architecture &amp; Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="28" height="28" align="absmiddle" alt="" /> Architecture &amp; Tech Stack
 
 <div align="center">
 <picture>
@@ -188,7 +201,7 @@ Instead of keeping maintenance records trapped inside paper notebooks or disconn
   <img src="./profile/assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
-## Platforms
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="28" height="28" align="absmiddle" alt="" /> Platforms
 
 - **Web &amp; Installable PWA:** Dedicated responsive experiences tailored for both workshop teams and vehicle owners across desktop and mobile browsers (`app.cartellapp.ir`).
 - **Android Application:** Unified native Android wrapper built with Capacitor, offering native push notifications, streamlined mobile authentication, and distribution through **Cafe Bazaar**.
